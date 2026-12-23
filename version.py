@@ -1,0 +1,7 @@
+"""jz-agent 版本与元数据。"""
+__version__ = "1.0.0"
+__app_name__ = "jz-agent"
+__display_name__ = "jz-agent 建筑市政智能助手"
+__app_id__ = "JZAgent.Desktop.1"
+__publisher__ = "jz-agent 项目组"
+__description__ = "面向建筑与市政工程领域的三工作流桌面 Agent：规范问答、技术标终稿、施工资料整编。"

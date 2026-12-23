@@ -1,0 +1,5 @@
+bottle==0.13.5
+python-docx==1.1.2
+lxml>=5.0
+# 仅构建安装包时需要：
+pyinstaller==6.15.0
